@@ -119,7 +119,7 @@ def load_csv_to_bst(filename):
 # MAIN TEST
 # ======================
 if __name__ == "__main__":
-    filename = "data/sample.csv"
+    filename = "data/autonomous_driving_expanded_dataset.csv"
 
     tree = load_csv_to_bst(filename)
 
